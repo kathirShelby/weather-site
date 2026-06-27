@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#00dbde,#00a6ff);
+}
+
+.card{
+    width:90%;
+    max-width:420px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    color:white;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.search{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+}
+
+.search input{
+    flex:1;
+    height:55px;
+    border:none;
+    outline:none;
+    border-radius:30px;
+    padding:0 25px;
+    font-size:18px;
+    background:#f1f1f1;
+}
+
+.search button{
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:22px;
+    background:white;
+    transition:.3s;
+}
+
+.search button:hover{
+    transform:scale(1.1);
+}
+
+.weather{
+    margin-top:25px;
+}
+
+.weather-icon{
+    width:180px;
+    margin-top:10px;
+}
+
+.temp{
+    font-size:70px;
+    font-weight:600;
+    margin-top:10px;
+}
+
+.temp::after{
+    content:"°C";
+    font-size:35px;
+}
+
+.city{
+    font-size:35px;
+    font-weight:500;
+    margin-top:10px;
+}
+
+.details{
+    display:flex;
+    justify-content:space-between;
+    margin-top:40px;
+}
+
+.col{
+    display:flex;
+    align-items:center;
+    text-align:left;
+    gap:12px;
+}
+
+.col img{
+    width:45px;
+}
+
+.humidity,
+.wind{
+    font-size:24px;
+    font-weight:600;
+}
+
+.col p:last-child{
+    font-size:15px;
+    opacity:.8;
+}
